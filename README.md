@@ -1,53 +1,56 @@
 # 🛡️ Phishing URL Detection Using Machine Learning
 
-## Overview
-In today's digital era, phishing attacks pose a significant threat to individuals, organizations, and internet users worldwide. This project aims to build and evaluate multiple machine learning models to detect **phishing URLs** based on a rich set of URL and domain-based features.
+## 🧩 Overview
+In the modern digital landscape, **phishing attacks** remain one of the most prevalent cybersecurity threats, targeting both individuals and organizations.  
+This project focuses on building and evaluating multiple **machine learning models** to automatically detect **phishing URLs** using a comprehensive set of URL- and domain-based features.
 
-By leveraging advanced data analysis and predictive modeling, our system classifies URLs as **"Phishing"** or **"Legitimate"**, helping mitigate the risk of cyber-attacks and protect online users.
+By combining advanced feature engineering, statistical analysis, and predictive modeling, the system classifies URLs as **“Phishing”** or **“Legitimate”**, aiming to strengthen web security and protect users against malicious online activities.
 
 ---
 
 ## 📊 Dataset
-The dataset consists of multiple URL-related features including:
-- URL length, special character counts, subdomain structures, and domain metadata.
-- WHOIS information, page rank, web traffic, and SSL-related features.
-- Statistical reports and other behavior-based indicators.
+The dataset includes a diverse range of URL-related attributes, such as:
+- **Structural features** — URL length, presence of special characters, subdomain depth.  
+- **Domain features** — WHOIS metadata, DNS records, domain age, SSL certificate details.  
+- **Traffic & popularity metrics** — PageRank, Alexa ranking, and web traffic scores.  
+- **Heuristic & behavioral indicators** — Statistical reports and blacklisting information.
 
-The target label is binary:
-- **Phishing**: Malicious URL designed to trick users.
-- **Legitimate**: Safe and verified URL.
+The **target variable** is binary:
+- `Phishing` → Malicious URL designed to deceive users.  
+- `Legitimate` → Safe and verified website.
 
 ---
 
-## 🧠 Machine Learning Models Evaluated
+## 🧠 Models Implemented
+The following machine learning algorithms were trained and compared:
 - **Logistic Regression**
 - **Decision Tree Classifier**
 - **Random Forest Classifier**
 - **Support Vector Machine (SVM)**
-- **Neural Network (MLPClassifier)**
+- **Multilayer Perceptron (Neural Network)**
 
-Each model is evaluated using the following metrics:
-- **Accuracy**
-- **Precision**
-- **Recall**
-- **F1-Score**
-- **AUC-ROC Curve**
+Each model was evaluated using key performance metrics:
+- Accuracy  
+- Precision  
+- Recall  
+- F1-Score  
+- AUC-ROC Curve  
 
 ---
 
-## ⚙️ How to Run
-1. Clone the repository:
+## ⚙️ Usage
+1. **Clone the repository**
     ```bash
     git clone <repository-url>
     cd <repository-directory>
     ```
 
-2. Install required packages:
+2. **Install dependencies**
     ```bash
     pip install -r requirements.txt
     ```
 
-3. Run the training and evaluation script:
+3. **Train and evaluate models**
     ```bash
     python phishing_url_model.py
     ```
@@ -55,33 +58,39 @@ Each model is evaluated using the following metrics:
 ---
 
 ## 📈 Results
-The results include detailed evaluation reports, confusion matrices, and visualizations of model performance, helping identify the most effective detection approach.
+The project outputs:
+- Detailed performance reports and metrics  
+- Confusion matrices for all models  
+- Visual comparisons (ROC curves, feature importance plots)  
+
+These insights help determine the most effective model for phishing URL detection and guide further optimization.
 
 ---
 
-## 🧑‍💻 Team Members
-- **Hagai Astrin**
-- **Assaf Zaneu**
-- **Yehonatan Segal**
-- **Barak Tubul**
+## 👥 Team Members
+- **Hagai Astrin**  
+- **Assaf Zaneu**  
+- **Yehonatan Segal**  
+- **Barak Tubul**  
 - **Nofar Avraham**
 
 ---
 
-## 🚀 Goal
-Our goal is to contribute to the fight against phishing by providing a machine learning-based detection framework that can be further enhanced or integrated into cybersecurity solutions.
+## 🚀 Project Goal
+Our mission is to enhance online safety by delivering a **scalable, ML-driven phishing detection framework** that can be seamlessly integrated into modern cybersecurity platforms or browser-based defense systems.
 
 ---
 
 ## 📄 License
-This project is released under the [MIT License](LICENSE).
+This project is distributed under the terms of the [MIT License](LICENSE).
 
 ---
 
 ## 🤝 Contributing
-We welcome contributions, suggestions, and collaborations. Feel free to open issues or submit pull requests.
+We welcome community contributions!  
+If you’d like to improve the model, enhance the feature set, or add visualizations, please open an **issue** or submit a **pull request**.
 
 ---
 
 ## 📬 Contact
-For more information, please contact any of the project members.
+For inquiries or collaboration opportunities, please reach out to any of the project contributors.
